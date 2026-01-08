@@ -1,0 +1,4 @@
+-r base.txt
+ruff==0.14.8
+curlylint==0.13.1
+djhtml==1.4.13
