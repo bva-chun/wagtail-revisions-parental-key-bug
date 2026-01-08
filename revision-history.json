@@ -1,0 +1,200 @@
+// 1. After adding initial 2 bread items and publishing (latest_revision: 113)
+{
+    "breads": [
+        {
+            "pk": 1,
+            "page": 76,
+            "profile": 34
+        },
+        {
+            "pk": 2,
+            "page": 76,
+            "profile": 39
+        }
+    ]
+}
+// 2. After adding 1 new bread item and publishing (latest_revision: 114) - the latest item has a pk of null. 
+{
+    "breads": [
+        {
+            "pk": 1,
+            "page": 76,
+            "profile": 34
+        },
+        {
+            "pk": 2,
+            "page": 76,
+            "profile": 39
+        },
+        {
+            "pk": null,
+            "page": 76,
+            "profile": 49
+        }
+    ]
+}
+// 3. After adding 2 new bread items and publishing (latest_revision: 115) - the latest items have a pk of null.
+{
+    "breads": [
+        {
+            "pk": 1,
+            "page": 76,
+            "profile": 34
+        },
+        {
+            "pk": 2,
+            "page": 76,
+            "profile": 39
+        },
+        {
+            "pk": 3,
+            "page": 76,
+            "profile": 49
+        },
+        {
+            "pk": null,
+            "page": 76,
+            "profile": 57
+        },
+        {
+            "pk": null,
+            "page": 76,
+            "profile": 36
+        }
+    ]
+}
+// 4. After unpublishing and then re-publishing the page (latest_revision: 116) - the latest items are duplicated. 
+{
+    "breads": [
+        {
+            "pk": 1,
+            "page": 76,
+            "profile": 34
+        },
+        {
+            "pk": 2,
+            "page": 76,
+            "profile": 39
+        },
+        {
+            "pk": 3,
+            "page": 76,
+            "profile": 49
+        },
+        {
+            "pk": 6,
+            "page": 76,
+            "profile": 57
+        },
+        {
+            "pk": 7,
+            "page": 76,
+            "profile": 36
+        },
+        {
+            "pk": 8,
+            "page": 76,
+            "profile": 57
+        },
+        {
+            "pk": 9,
+            "page": 76,
+            "profile": 36
+        }
+    ]
+}
+// 5. After adding 1 new item (latest_revision: 117) - the latest item has a pk of null. 
+{
+    "breads": [
+        {
+            "pk": 1,
+            "page": 76,
+            "profile": 34
+        },
+        {
+            "pk": 2,
+            "page": 76,
+            "profile": 39
+        },
+        {
+            "pk": 3,
+            "page": 76,
+            "profile": 49
+        },
+        {
+            "pk": 6,
+            "page": 76,
+            "profile": 57
+        },
+        {
+            "pk": 7,
+            "page": 76,
+            "profile": 36
+        },
+        {
+            "pk": 8,
+            "page": 76,
+            "profile": 57
+        },
+        {
+            "pk": 9,
+            "page": 76,
+            "profile": 36
+        },
+        {
+            "pk": null,
+            "page": 76,
+            "profile": 40
+        }
+    ],
+}
+// 6. After unpublishing and re-publishing the page (latest_revision: 118) - the latest item is duplicated. 
+{
+    "breads": [
+        {
+            "pk": 1,
+            "page": 76,
+            "profile": 34
+        },
+        {
+            "pk": 2,
+            "page": 76,
+            "profile": 39
+        },
+        {
+            "pk": 3,
+            "page": 76,
+            "profile": 49
+        },
+        {
+            "pk": 6,
+            "page": 76,
+            "profile": 57
+        },
+        {
+            "pk": 7,
+            "page": 76,
+            "profile": 36
+        },
+        {
+            "pk": 8,
+            "page": 76,
+            "profile": 57
+        },
+        {
+            "pk": 9,
+            "page": 76,
+            "profile": 36
+        },
+        {
+            "pk": 11,
+            "page": 76,
+            "profile": 40
+        },
+        {
+            "pk": 12,
+            "page": 76,
+            "profile": 40
+        }
+    ],
+}

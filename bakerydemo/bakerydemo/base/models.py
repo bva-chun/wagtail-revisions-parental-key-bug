@@ -226,6 +226,22 @@ class FooterText(
         verbose_name_plural = "footer text"
 
 
+class BreadItem(models.Model):
+    profile = models.ForeignKey(
+        "breads.BreadPage",
+        null=False,
+        blank=False,
+        on_delete=models.CASCADE,
+        related_name="standard_page_bread",
+        verbose_name="Bread"
+    )
+    page = ParentalKey(
+        "base.StandardPage",
+        on_delete=models.CASCADE,
+        related_name="breads"
+    )
+
+
 class StandardPage(Page):
     """
     A generic content page. On this demo site we use it for an about page but
@@ -249,6 +265,7 @@ class StandardPage(Page):
         FieldPanel("introduction"),
         FieldPanel("body"),
         FieldPanel("image"),
+        InlinePanel("breads"),
     ]
 
     api_fields = [
